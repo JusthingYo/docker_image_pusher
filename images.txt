@@ -36,3 +36,4 @@
 #nginx:1.30.6
 #nacos/nacos-server:v2.5.5
 ghcr.io/project-zot/zot:latest
+
